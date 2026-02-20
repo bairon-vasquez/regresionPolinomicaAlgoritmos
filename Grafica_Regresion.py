@@ -1,10 +1,14 @@
+import os
 from google import genai
+from dotenv import load_dotenv
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 import time
 
-MI_API_KEY = "AIzaSyAj_Y_IybBJAQ11qGNPTfiBJmvlnzfODoo"
+# 1. Cargar las variables ocultas del archivo .env
+load_dotenv()
+MI_API_KEY = os.getenv("API_KEY_GOOGLE")
 
 # 1. La nueva forma de conectarse
 cliente_ia = genai.Client(api_key=MI_API_KEY) 

@@ -1,0 +1,10 @@
+# Ignorar el archivo de variables de entorno (¡Muy importante!)
+.env
+
+# Ignorar archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Ignorar los excels generados (opcional, si no quieres subir el excel a GitHub)
+*.xlsx
+*.csv
